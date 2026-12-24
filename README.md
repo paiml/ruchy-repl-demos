@@ -195,7 +195,7 @@ for wine in wines {
 - **Real-World Impact**: Historical insights (Titanic), market applications (Wine Quality)
 - **Perfect for Learning**: Canonical examples that every data scientist recognizes
 
-📖 **Want full tutorials?** → [**Chapter 8: Data Science Analytics**](https://paiml.github.io/ruchy-repl-demos/) in the interactive book!
+📖 **Want full tutorials?** → Read [**the interactive book**](https://paiml.github.io/ruchy-repl-demos/)!
 
 ## ✅ Working Examples (Latest Ruchy)
 
