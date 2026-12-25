@@ -669,12 +669,11 @@ println("• Colab integration for ML workloads");
 
 ## Next Steps
 
-- Explore [advanced profiling techniques](ch09-02-wasm-profiling.md)
-- Learn about [WASM deployment patterns](ch09-03-wasm-deployment.md)
-- Master [cross-platform integration](ch09-04-wasm-integration.md)
+- Explore advanced profiling techniques
+- Learn about WASM deployment patterns
+- Master cross-platform integration
 
 ---
 
-**Complete Demo File:** [`wasm_analysis_demo.ruchy`](../../demos/repl/09-wasm-analysis/wasm_analysis_demo.ruchy)
 
 *Every code snippet is tested and verified working. Copy-paste directly into your Ruchy REPL or notebook environment.*

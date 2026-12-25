@@ -812,7 +812,7 @@ ruchy wasm arrays.ruchy --deploy --deploy-target cloudflare
 ## Next Steps
 
 - Master [WASM Function Exports](ch02-01-wasm-basic-functions.md)
-- Explore [WASM Structs & Data](ch02-02-wasm-data-structures.md)
+- Explore [WASM Structs & Data](ch03-02-wasm-hashmaps-structs.md)
 - Learn [WASM Closures & Higher-Order Functions](ch02-03-wasm-closures.md)
 
 ---

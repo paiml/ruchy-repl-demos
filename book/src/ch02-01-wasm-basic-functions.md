@@ -611,12 +611,11 @@ ruchy wasm basic_functions.ruchy --deploy --deploy-target cloudflare
 
 ## Next Steps
 
-- Explore [WASM Data Structures](ch02-02-wasm-data-structures.md)
+- Explore [WASM Data Structures](ch03-00-wasm-data-structures-tdd.md)
 - Learn [WASM Closures & Higher-Order Functions](ch02-03-wasm-closures.md)
-- Master [WASM Memory Management](ch02-04-wasm-memory.md)
+- Master [WASM Memory Management](ch06-04-wasm-memory.md)
 
 ---
 
-**Complete Demo:** [`basic_functions.ruchy`](../../demos/wasm/02-functions/basic_functions.ruchy)
 
 *All function exports tested across browser, Node.js, and Cloudflare Workers. Performance benchmarks and error handling validated.*

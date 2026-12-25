@@ -74,15 +74,24 @@ jobs:
         echo "📚 Checking book chapter links..."
         failed_files=0
         total_files=0
-        
-        find book/src -name "*.md" | while read -r file; do
+
+        if ! chapters=$(find book/src -name "*.md"); then
+          echo "❌ Link validation failed: could not list the chapters under book/src"
+          exit 1
+        fi
+        if [ -z "$chapters" ]; then
+          echo "❌ Link validation failed: no chapter found under book/src, nothing was checked"
+          exit 1
+        fi
+
+        while read -r file; do
           total_files=$((total_files + 1))
           echo "Checking: $file"
           if ! markdown-link-check "$file" --config .markdown-link-check.json 2>/dev/null; then
             echo "❌ Broken links found in: $file"
             failed_files=$((failed_files + 1))
           fi
-        done
+        done <<< "$chapters"
         
         if [ "$failed_files" -gt 0 ]; then
           echo "❌ Link validation failed: $failed_files files with broken links"
