@@ -111,11 +111,6 @@ cargo install ruchy
 git clone https://github.com/paiml/ruchy-repl-demos.git
 cd ruchy-repl-demos
 
-# Try data science demos (NEW!)
-ruchy demos/repl/08-data-science/iris_analysis_demo.ruchy
-ruchy demos/repl/08-data-science/titanic_survival_demo.ruchy
-ruchy demos/repl/08-data-science/wine_quality_demo.ruchy
-
 # Run comprehensive test suite
 ruchy tests/test_data_science.ruchy
 ruchy tests/test_wine_quality.ruchy
@@ -129,7 +124,7 @@ ruchy demos/repl/03-data-structures/objects_and_arrays.ruchy
 
 ### Iris Dataset Analysis
 **Industry Standard:** Fisher's Iris dataset (1936) - The "Hello World" of ML  
-**Demo File:** [demos/repl/08-data-science/iris_analysis_demo.ruchy](./demos/repl/08-data-science/iris_analysis_demo.ruchy)  
+**Demo File:** removed on 15 October 2025; it did not run.  
 **Test Coverage:** [tests/test_data_science.ruchy](./tests/test_data_science.ruchy)
 
 ```ruchy
@@ -152,7 +147,7 @@ let prediction = if iris[0].petal_length > 2.5 { "not_setosa" } else { "setosa" 
 
 ### Titanic Survival Analysis  
 **Historical Dataset:** RMS Titanic passenger data (1912) - Demographic analysis  
-**Demo File:** [demos/repl/08-data-science/titanic_survival_demo.ruchy](./demos/repl/08-data-science/titanic_survival_demo.ruchy)
+**Demo File:** removed on 15 October 2025; it did not run.
 
 ```ruchy
 // Gender-based survival analysis
@@ -170,7 +165,7 @@ println(f"Female survival rate: {survival_rate}%");
 
 ### Wine Quality Prediction
 **Advanced Analytics:** Wine Quality dataset (2009) - Feature correlation analysis  
-**Demo File:** [demos/repl/08-data-science/wine_quality_demo.ruchy](./demos/repl/08-data-science/wine_quality_demo.ruchy)  
+**Demo File:** removed on 15 October 2025; it did not run.  
 **TDD Tests:** [tests/test_wine_quality.ruchy](./tests/test_wine_quality.ruchy)
 
 ```ruchy

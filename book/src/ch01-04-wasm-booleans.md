@@ -585,7 +585,7 @@ ruchy wasm booleans.ruchy --deploy --deploy-target cloudflare
 
 - Explore [WASM Arrays & Linear Memory](ch01-05-wasm-arrays.md)
 - Learn [WASM Function Exports](ch02-01-wasm-basic-functions.md)
-- Master [WASM Structs & Data](ch02-02-wasm-data-structures.md)
+- Master [WASM Structs & Data](ch03-02-wasm-hashmaps-structs.md)
 
 ---
 

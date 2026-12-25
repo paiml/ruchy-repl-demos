@@ -170,12 +170,10 @@ println(model_accuracy);
 
 ## Next Steps
 
-- Try the [full Iris demo](../../demos/repl/08-data-science/iris_analysis_demo.ruchy)
 - Explore [Titanic survival analysis](ch08-02-aggregation.md) for demographic patterns
 - Learn about [regression with Boston housing](ch08-03-visualization.md)
 
 ---
 
-**Complete Demo File:** [`iris_analysis_demo.ruchy`](../demos/repl/08-data-science/iris_analysis_demo.ruchy)
 
 *Every code snippet is tested and verified working. Copy-paste directly into your Ruchy REPL.*
